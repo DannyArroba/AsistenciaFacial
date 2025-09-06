@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "294770175711",
+    "project_id": "prueba-57ad6",
+    "storage_bucket": "prueba-57ad6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:294770175711:android:aae5feeca44830f93d036a",
+        "android_client_info": {
+          "package_name": "dev.danny.asistencia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-vLLb7jICJpF6cXTIs83vaJOHUhagbtc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
